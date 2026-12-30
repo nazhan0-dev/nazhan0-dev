@@ -1,8 +1,5 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="profile/hero-still.svg">
-  <img src="profile/hero.svg" width="100%" alt="Nashan Sama, full-stack web developer in Songkhla, Thailand. A globe made of screenshots from his apps turns slowly between his first and last name.">
-</picture>
-<img src="profile/about.svg" width="100%" alt="3rd-year Computer Science student building web apps for real-world problems. Studying at Songkhla Rajabhat University. Learning backend architecture and cloud.">
+<img src="profile/banner.svg" width="100%" alt="Nashan Sama, full-stack web developer in Songkhla, Thailand">
+<img src="profile/about-me.svg" width="100%" alt="About me. I build full-stack web apps that solve real-world problems. Studying: Computer Science, 3rd year, Songkhla Rajabhat University. Learning now: backend architecture and cloud. What I build: dashboards, maps and live tracking. How I work: from database design and API to a finished, responsive page. Team project: Songkhla SOS, a flood help system by a team of five. For the classroom: AI Game Lab, a pixel game site for a kids' class on AI.">
 
 <p align="center">
   <a href="https://github.com/nazhan0-dev/Branch-Flow"><img src="profile/branchflow.svg" width="32.5%" alt="BranchFlow: branch restocking and live delivery tracking"></a>
