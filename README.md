@@ -1,19 +1,22 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="globe/hero-still.svg">
-  <img src="globe/hero.svg" width="100%" alt="Nashan Sama, full-stack web developer in Songkhla, Thailand. A globe made of screenshots from his apps turns slowly between his first and last name.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="profile/hero-still.svg">
+  <img src="profile/hero.svg" width="100%" alt="Nashan Sama, full-stack web developer in Songkhla, Thailand. A globe made of screenshots from his apps turns slowly between his first and last name.">
 </picture>
-<img src="globe/about.svg" width="100%" alt="3rd-year Computer Science student building web apps for real-world problems. Studying at Songkhla Rajabhat University. Learning backend architecture and cloud.">
+<img src="profile/about.svg" width="100%" alt="3rd-year Computer Science student building web apps for real-world problems. Studying at Songkhla Rajabhat University. Learning backend architecture and cloud.">
 
 <p align="center">
-  <a href="https://github.com/nazhan0-dev/Branch-Flow"><img src="globe/branchflow.svg" width="32.5%" alt="BranchFlow: branch restocking and live delivery tracking"></a>
-  <a href="https://github.com/nazhan0-dev/moto-parts-stock"><img src="globe/moto-parts.svg" width="32.5%" alt="Moto Parts Stock: parts and repair jobs for a motorcycle shop"></a>
-  <a href="https://github.com/nazhan0-dev/Gold-Watch"><img src="globe/goldwatch.svg" width="32.5%" alt="GoldWatch: Thai and world gold prices with history"></a>
-  <a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><img src="globe/beacon.svg" width="32.5%" alt="Beacon: guard shifts on a map with GPS check-in"></a>
-  <a href="https://github.com/nazhan0-dev/ithub-fullstack-ecommerce"><img src="globe/ithub.svg" width="32.5%" alt="IT Hub: IT gear store with coupons and card payments"></a>
-  <a href="https://github.com/nazhan0-dev/python-algorithm-visualizers"><img src="globe/algorithms.svg" width="32.5%" alt="Python Algorithm Visualizers: EV routes, sorting and searching (team project)"></a>
+  <a href="https://github.com/nazhan0-dev/Branch-Flow"><img src="profile/branchflow.svg" width="32.5%" alt="BranchFlow: branch restocking and live delivery tracking"></a>
+  <a href="https://github.com/nazhan0-dev/moto-parts-stock"><img src="profile/moto-parts.svg" width="32.5%" alt="Moto Parts Stock: parts and repair jobs for a motorcycle shop"></a>
+  <a href="https://github.com/nazhan0-dev/Gold-Watch"><img src="profile/goldwatch.svg" width="32.5%" alt="GoldWatch: Thai and world gold prices with history"></a>
+  <a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><img src="profile/beacon.svg" width="32.5%" alt="Beacon: guard shifts on a map with GPS check-in"></a>
+  <a href="https://github.com/nazhan0-dev/ithub-fullstack-ecommerce"><img src="profile/ithub.svg" width="32.5%" alt="IT Hub: IT gear store with coupons and card payments"></a>
+  <a href="https://github.com/nazhan0-dev/python-algorithm-visualizers"><img src="profile/algorithms.svg" width="32.5%" alt="Python Algorithm Visualizers: EV routes, sorting and searching (team project)"></a>
+  <a href="https://github.com/sawarindev2005/Songkhla_SOS"><img src="profile/songkhla-sos.svg" width="32.5%" alt="Songkhla SOS: flood help requests and rescue teams (team project)"></a>
+  <a href="https://github.com/sawarindev2005/ai-game-lab"><img src="profile/ai-game-lab.svg" width="32.5%" alt="AI Game Lab: pixel game site for a kids' AI class, built as a pair"></a>
+  <a href="https://github.com/nazhan0-dev?tab=repositories"><img src="profile/more.svg" width="32.5%" alt="All repositories"></a>
 </p>
 
-<img src="globe/stack.svg" width="100%" alt="Tech stack: React, Next.js, Tailwind, Node.js, Express, Socket.IO, Java, Spring Boot, Python, MySQL, Git, GitHub Actions, Docker, Postman, Figma, Jira">
+<img src="profile/stack.svg" width="100%" alt="Tech stack: React, Next.js, Tailwind, Node.js, Express, Socket.IO, Java, Spring Boot, Python, MySQL, Git, GitHub Actions, Docker, Postman, Figma, Jira">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
