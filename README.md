@@ -3,9 +3,14 @@
   <img alt="Nashan Sama, full-stack web developer, with scrolling screenshots of his projects" src="motion/banner-light.svg" width="100%">
 </picture>
 
-I'm a 3rd-year Computer Science student building full-stack web applications that solve real-world problems. Currently learning backend architecture and cloud.
-
 **[See GoldWatch live](https://gold-watch-phi.vercel.app)** · [Nashansama1234@gmail.com](mailto:Nashansama1234@gmail.com)
+
+### About me
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="motion/about-dark.svg">
+  <img alt="3rd-year Computer Science student at Songkhla Rajabhat University, based in Songkhla, Thailand. I build full-stack web apps for real-world problems and am learning backend architecture and cloud. Team project: Songkhla SOS, a flood help-request system." src="motion/about-light.svg" width="100%">
+</picture>
 
 ### Projects
 
