@@ -15,7 +15,7 @@
   <a href="https://github.com/nazhan0-dev?tab=repositories"><img src="profile/more-th.svg" width="32.5%" alt="ดู repo ทั้งหมด"></a>
 </p>
 
-<img src="profile/tech-stack-th.svg" width="100%" alt="เทคโนโลยีที่ใช้: React, Next.js, TypeScript, Tailwind, Node.js, Express, Socket.IO, Java, Spring Boot, Python, MySQL, Docker, Git, GitHub Actions, Figma, Jira, Postman, ChatGPT, Codex, Claude, Gemini, Grok">
+<img src="profile/tools-th.svg" width="100%" alt="เทคโนโลยีที่ใช้: React, Next.js, TypeScript, Tailwind, Node.js, Express, Socket.IO, Java, Spring Boot, Python, MySQL, Docker, Git, GitHub Actions, Figma, Jira, Postman, ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">

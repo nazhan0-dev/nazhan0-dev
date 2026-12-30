@@ -15,7 +15,7 @@
   <a href="https://github.com/nazhan0-dev?tab=repositories"><img src="profile/more.svg" width="32.5%" alt="All repositories"></a>
 </p>
 
-<img src="profile/tech-stack-en.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Express, Socket.IO, Java, Spring Boot, Python. Data and DevOps: MySQL, Docker, Git, GitHub Actions. Design and tools: Figma, Jira, Postman. AI tools: ChatGPT, Codex, Claude, Gemini, Grok.">
+<img src="profile/tools-en.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Express, Socket.IO, Java, Spring Boot, Python. Data and DevOps: MySQL, Docker, Git, GitHub Actions. Design and tools: Figma, Jira, Postman. AI tools: ChatGPT, Codex, Claude, Claude Code, Gemini, Grok.">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
