@@ -1,3 +1,5 @@
+<p align="right"><b>English</b> · <a href="https://github.com/nazhan0-dev/nazhan0-dev/blob/main/README.th.md">ภาษาไทย</a></p>
+
 <img src="profile/banner.svg" width="100%" alt="Nashan Sama, full-stack web developer in Songkhla, Thailand">
 <img src="profile/about-me.svg" width="100%" alt="About me. I build full-stack web apps that solve real-world problems. Studying: Computer Science, 3rd year, Songkhla Rajabhat University. Learning now: backend architecture and cloud. What I build: dashboards, maps and live tracking. How I work: from database design and API to a finished, responsive page. Team project: Songkhla SOS, a flood help system by a team of five. For the classroom: AI Game Lab, a pixel game site for a kids' class on AI.">
 
@@ -13,7 +15,7 @@
   <a href="https://github.com/nazhan0-dev?tab=repositories"><img src="profile/more.svg" width="32.5%" alt="All repositories"></a>
 </p>
 
-<img src="profile/tech-stack.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Express, Socket.IO, Java, Spring Boot, Python. Data and DevOps: MySQL, Docker, Git, GitHub Actions. Design and tools: Figma, Jira, Postman.">
+<img src="profile/tech-stack-en.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Express, Socket.IO, Java, Spring Boot, Python. Data and DevOps: MySQL, Docker, Git, GitHub Actions. Design and tools: Figma, Jira, Postman. AI tools: ChatGPT, Codex, Claude, Gemini, Grok.">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
