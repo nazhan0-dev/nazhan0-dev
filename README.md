@@ -16,7 +16,7 @@
   <a href="https://github.com/nazhan0-dev?tab=repositories"><img src="profile/more.svg" width="32.5%" alt="All repositories"></a>
 </p>
 
-<img src="profile/stack.svg" width="100%" alt="Tech stack: React, Next.js, Tailwind, Node.js, Express, Socket.IO, Java, Spring Boot, Python, MySQL, Git, GitHub Actions, Docker, Postman, Figma, Jira">
+<img src="profile/stack-groups.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Express, Socket.IO, Java, Spring Boot, Python. Data and DevOps: MySQL, Docker, Git, GitHub Actions. Design and tools: Figma, Jira, Postman.">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
