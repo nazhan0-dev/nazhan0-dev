@@ -28,73 +28,17 @@ I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build
 
 ### Featured projects
 
-#### [BranchFlow](https://github.com/nazhan0-dev/Branch-Flow)
+<a href="https://github.com/nazhan0-dev/Branch-Flow"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-branchflow-dark.svg"><img src="img/card-branchflow-light.svg" width="100%" alt="BranchFlow: When a branch runs low, the system drafts a restock request, the warehouse approves it, and everyone can follow the truck. 4 roles: branch, warehouse, driver and executive; Live truck position on a map over Socket.IO; Suggests how to split stock when there is not enough. React, Express, MySQL, Socket.IO, Leaflet"></picture></a>
 
-<a href="https://github.com/nazhan0-dev/Branch-Flow"><img align="right" width="44%" src="img/show-branchflow.svg" alt="BranchFlow"></a>
+<a href="https://gold-watch-phi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-goldwatch-dark.svg"><img src="img/card-goldwatch-light.svg" width="100%" alt="GoldWatch: Thai and world gold prices are spread over many sites. GoldWatch puts them in one place and keeps the history. Collects prices from an API and by scraping HTML; one source failing does not stop the others; Charts from 1 day to 1 year, grouped in SQL; Still shows the last known price if the API is down. Next.js, TypeScript, Spring Boot, MySQL, Docker"></picture></a>
 
-When a branch runs low, the system drafts a restock request, the warehouse approves it, and everyone can follow the truck.
+<p align="right"><sub><a href="https://github.com/nazhan0-dev/Gold-Watch">Source code GoldWatch</a></sub></p>
 
-- 4 roles: branch, warehouse, driver and executive
-- Live truck position on a map over Socket.IO
-- Suggests how to split stock when there is not enough
+<a href="https://prayer-times-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-prayer-times-dark.svg"><img src="img/card-prayer-times-light.svg" width="100%" alt="Prayer Times: Prayer times for all 77 Thai provinces and cities worldwide, in Thai, English, Malay and Arabic. Tests compare every imported time with the official Excel tables; Works offline and installs like an app; Finds your province on the device, so your location stays private in Thailand. Next.js, TypeScript, Tailwind, Vitest"></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-branchflow-dark.svg">
-  <img src="img/chips-branchflow-light.svg" alt="React, Express, MySQL, Socket.IO, Leaflet">
-</picture>
+<p align="right"><sub><a href="https://github.com/nazhan0-dev/prayer-times-web">Source code Prayer Times</a></sub></p>
 
-<br clear="both">
-
-#### [GoldWatch](https://github.com/nazhan0-dev/Gold-Watch)
-
-<a href="https://gold-watch-phi.vercel.app"><img align="right" width="44%" src="img/show-goldwatch.svg" alt="GoldWatch"></a>
-
-Thai and world gold prices are spread over many sites. GoldWatch puts them in one place and keeps the history.
-
-- Collects prices from an API and by scraping HTML; one source failing does not stop the others
-- Charts from 1 day to 1 year, grouped in SQL
-- Still shows the last known price if the API is down
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-goldwatch-dark.svg">
-  <img src="img/chips-goldwatch-light.svg" alt="Next.js, TypeScript, Spring Boot, MySQL, Docker">
-</picture>
-
-<br clear="both">
-
-#### [Prayer Times](https://github.com/nazhan0-dev/prayer-times-web)
-
-<a href="https://prayer-times-th.vercel.app"><img align="right" width="44%" src="img/show-prayer-times.svg" alt="Prayer Times"></a>
-
-Prayer times for all 77 Thai provinces and cities worldwide, in Thai, English, Malay and Arabic.
-
-- Tests compare every imported time with the official Excel tables
-- Works offline and installs like an app
-- Finds your province on the device, so your location stays private in Thailand
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-prayer-times-dark.svg">
-  <img src="img/chips-prayer-times-light.svg" alt="Next.js, TypeScript, Tailwind, Vitest">
-</picture>
-
-<br clear="both">
-
-#### [Beacon](https://github.com/nazhan0-dev/Workshop-Map-Beacon)
-
-<a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><img align="right" width="44%" src="img/show-beacon.svg" alt="Beacon"></a>
-
-Started as a one-page React workshop and grew into a full security guard scheduling system.
-
-- Drag guards onto a map; pins show full, short or empty posts
-- GPS check-in that only works within range of the post
-- 45 REST endpoints, with leave requests and incident reports
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-beacon-dark.svg">
-  <img src="img/chips-beacon-light.svg" alt="React, Express, MySQL, Leaflet">
-</picture>
-
-<br clear="both">
+<a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-beacon-dark.svg"><img src="img/card-beacon-light.svg" width="100%" alt="Beacon: Started as a one-page React workshop and grew into a full security guard scheduling system. Drag guards onto a map; pins show full, short or empty posts; GPS check-in that only works within range of the post; 45 REST endpoints, with leave requests and incident reports. React, Express, MySQL, Leaflet"></picture></a>
 
 ### More projects
 

@@ -28,73 +28,17 @@
 
 ### โปรเจกต์เด่น
 
-#### [BranchFlow](https://github.com/nazhan0-dev/Branch-Flow)
+<a href="https://github.com/nazhan0-dev/Branch-Flow"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-branchflow-th-dark.svg"><img src="img/card-branchflow-th-light.svg" width="100%" alt="BranchFlow: พอสต็อกสาขาใกล้หมด ระบบจะร่างคำขอเติมให้ คลังกลางกดอนุมัติ แล้วทุกคนติดตามรถส่งของได้ ผู้ใช้ 4 บทบาท: สาขา คลังกลาง คนขับ และผู้บริหาร; เห็นตำแหน่งรถบนแผนที่แบบเรียลไทม์ผ่าน Socket.IO; เสนอวิธีแบ่งของให้แต่ละสาขาเมื่อของไม่พอ. React, Express, MySQL, Socket.IO, Leaflet"></picture></a>
 
-<a href="https://github.com/nazhan0-dev/Branch-Flow"><img align="right" width="44%" src="img/show-branchflow-th.svg" alt="BranchFlow"></a>
+<a href="https://gold-watch-phi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-goldwatch-th-dark.svg"><img src="img/card-goldwatch-th-light.svg" width="100%" alt="GoldWatch: ราคาทองไทยกับทองโลกกระจายอยู่หลายเว็บ GoldWatch รวมไว้ที่เดียวและเก็บประวัติให้ย้อนดู ดึงราคาจาก API และ HTML แหล่งหนึ่งล่ม แหล่งอื่นยังทำงานต่อ; กราฟตั้งแต่ 1 วันถึง 1 ปี รวมข้อมูลด้วย SQL; API ล่มก็ยังแสดงราคาล่าสุดที่มี. Next.js, TypeScript, Spring Boot, MySQL, Docker"></picture></a>
 
-พอสต็อกสาขาใกล้หมด ระบบจะร่างคำขอเติมให้ คลังกลางกดอนุมัติ แล้วทุกคนติดตามรถส่งของได้
+<p align="right"><sub><a href="https://github.com/nazhan0-dev/Gold-Watch">ดูโค้ด GoldWatch</a></sub></p>
 
-- ผู้ใช้ 4 บทบาท: สาขา คลังกลาง คนขับ และผู้บริหาร
-- เห็นตำแหน่งรถบนแผนที่แบบเรียลไทม์ผ่าน Socket.IO
-- เสนอวิธีแบ่งของให้แต่ละสาขาเมื่อของไม่พอ
+<a href="https://prayer-times-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-prayer-times-th-dark.svg"><img src="img/card-prayer-times-th-light.svg" width="100%" alt="Prayer Times: เวลาละหมาดครบ 77 จังหวัดและเมืองทั่วโลก ใช้ได้ทั้งไทย อังกฤษ มลายู และอาหรับ มี test เทียบเวลาทุกช่องกับตาราง Excel ต้นฉบับ; ใช้แบบออฟไลน์ได้ และติดตั้งเป็นแอปได้; ในไทยหาจังหวัดจากในเครื่อง ไม่ส่งพิกัดออกไป. Next.js, TypeScript, Tailwind, Vitest"></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-branchflow-dark.svg">
-  <img src="img/chips-branchflow-light.svg" alt="React, Express, MySQL, Socket.IO, Leaflet">
-</picture>
+<p align="right"><sub><a href="https://github.com/nazhan0-dev/prayer-times-web">ดูโค้ด Prayer Times</a></sub></p>
 
-<br clear="both">
-
-#### [GoldWatch](https://github.com/nazhan0-dev/Gold-Watch)
-
-<a href="https://gold-watch-phi.vercel.app"><img align="right" width="44%" src="img/show-goldwatch-th.svg" alt="GoldWatch"></a>
-
-ราคาทองไทยกับทองโลกกระจายอยู่หลายเว็บ GoldWatch รวมไว้ที่เดียวและเก็บประวัติให้ย้อนดู
-
-- ดึงราคาจาก API และ HTML แหล่งหนึ่งล่ม แหล่งอื่นยังทำงานต่อ
-- กราฟตั้งแต่ 1 วันถึง 1 ปี รวมข้อมูลด้วย SQL
-- API ล่มก็ยังแสดงราคาล่าสุดที่มี
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-goldwatch-dark.svg">
-  <img src="img/chips-goldwatch-light.svg" alt="Next.js, TypeScript, Spring Boot, MySQL, Docker">
-</picture>
-
-<br clear="both">
-
-#### [Prayer Times](https://github.com/nazhan0-dev/prayer-times-web)
-
-<a href="https://prayer-times-th.vercel.app"><img align="right" width="44%" src="img/show-prayer-times-th.svg" alt="Prayer Times"></a>
-
-เวลาละหมาดครบ 77 จังหวัดและเมืองทั่วโลก ใช้ได้ทั้งไทย อังกฤษ มลายู และอาหรับ
-
-- มี test เทียบเวลาทุกช่องกับตาราง Excel ต้นฉบับ
-- ใช้แบบออฟไลน์ได้ และติดตั้งเป็นแอปได้
-- ในไทยหาจังหวัดจากในเครื่อง ไม่ส่งพิกัดออกไป
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-prayer-times-dark.svg">
-  <img src="img/chips-prayer-times-light.svg" alt="Next.js, TypeScript, Tailwind, Vitest">
-</picture>
-
-<br clear="both">
-
-#### [Beacon](https://github.com/nazhan0-dev/Workshop-Map-Beacon)
-
-<a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><img align="right" width="44%" src="img/show-beacon-th.svg" alt="Beacon"></a>
-
-เริ่มจากงาน workshop React หน้าเดียว แล้วพัฒนาต่อเป็นระบบจัดเวร รปภ. เต็มรูปแบบ
-
-- ลากคนลงแผนที่ หมุดบอกว่าจุดไหนครบ ขาด หรือว่าง
-- เข้ากะด้วย GPS ต้องอยู่ในระยะของจุดเวรเท่านั้น
-- REST API 45 เส้น มีทั้งการลาและรายงานเหตุการณ์
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/chips-beacon-dark.svg">
-  <img src="img/chips-beacon-light.svg" alt="React, Express, MySQL, Leaflet">
-</picture>
-
-<br clear="both">
+<a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><picture><source media="(prefers-color-scheme: dark)" srcset="img/card-beacon-th-dark.svg"><img src="img/card-beacon-th-light.svg" width="100%" alt="Beacon: เริ่มจากงาน workshop React หน้าเดียว แล้วพัฒนาต่อเป็นระบบจัดเวร รปภ. เต็มรูปแบบ ลากคนลงแผนที่ หมุดบอกว่าจุดไหนครบ ขาด หรือว่าง; เข้ากะด้วย GPS ต้องอยู่ในระยะของจุดเวรเท่านั้น; REST API 45 เส้น มีทั้งการลาและรายงานเหตุการณ์. React, Express, MySQL, Leaflet"></picture></a>
 
 ### โปรเจกต์อื่น ๆ
 
