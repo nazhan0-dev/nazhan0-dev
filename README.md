@@ -47,11 +47,11 @@ I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build
 
 ### Live sites
 
-| Project | Live site | Code |
-|:--|:--|:--|
-| **GoldWatch** | [gold-watch-phi.vercel.app](https://gold-watch-phi.vercel.app) | [nazhan0-dev/Gold-Watch](https://github.com/nazhan0-dev/Gold-Watch) |
-| **Prayer Times** | [prayer-times-th.vercel.app](https://prayer-times-th.vercel.app) | [nazhan0-dev/prayer-times-web](https://github.com/nazhan0-dev/prayer-times-web) |
-| **AI Game Lab** | [aigamelab-th.vercel.app](https://aigamelab-th.vercel.app) | [sawarindev2005/ai-game-lab](https://github.com/sawarindev2005/ai-game-lab) |
+<p>
+  <a href="https://gold-watch-phi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-goldwatch-dark.svg"><img src="img/live-goldwatch-light.svg" width="76%" alt="GoldWatch: gold-watch-phi.vercel.app"></picture></a><a href="https://github.com/nazhan0-dev/Gold-Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-code-dark.svg"><img src="img/live-code-light.svg" width="23.9%" alt="Source code: GoldWatch"></picture></a>
+  <a href="https://prayer-times-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-prayer-times-dark.svg"><img src="img/live-prayer-times-light.svg" width="76%" alt="Prayer Times: prayer-times-th.vercel.app"></picture></a><a href="https://github.com/nazhan0-dev/prayer-times-web"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-code-dark.svg"><img src="img/live-code-light.svg" width="23.9%" alt="Source code: Prayer Times"></picture></a>
+  <a href="https://aigamelab-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-ai-game-lab-dark.svg"><img src="img/live-ai-game-lab-light.svg" width="76%" alt="AI Game Lab: aigamelab-th.vercel.app"></picture></a><a href="https://github.com/sawarindev2005/ai-game-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-code-dark.svg"><img src="img/live-code-light.svg" width="23.9%" alt="Source code: AI Game Lab"></picture></a>
+</p>
 
 <a href="mailto:Nashansama1234@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/contact-dark.svg"><img src="img/contact-light.svg" width="100%" alt="Email Nashan"></picture></a>
 

@@ -47,11 +47,11 @@
 
 ### เว็บที่เปิดใช้งานจริง
 
-| โปรเจกต์ | เว็บจริง | โค้ด |
-|:--|:--|:--|
-| **GoldWatch** | [gold-watch-phi.vercel.app](https://gold-watch-phi.vercel.app) | [nazhan0-dev/Gold-Watch](https://github.com/nazhan0-dev/Gold-Watch) |
-| **Prayer Times** | [prayer-times-th.vercel.app](https://prayer-times-th.vercel.app) | [nazhan0-dev/prayer-times-web](https://github.com/nazhan0-dev/prayer-times-web) |
-| **AI Game Lab** | [aigamelab-th.vercel.app](https://aigamelab-th.vercel.app) | [sawarindev2005/ai-game-lab](https://github.com/sawarindev2005/ai-game-lab) |
+<p>
+  <a href="https://gold-watch-phi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-goldwatch-th-dark.svg"><img src="img/live-goldwatch-th-light.svg" width="76%" alt="GoldWatch: gold-watch-phi.vercel.app"></picture></a><a href="https://github.com/nazhan0-dev/Gold-Watch"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-code-th-dark.svg"><img src="img/live-code-th-light.svg" width="23.9%" alt="ดูโค้ด GoldWatch"></picture></a>
+  <a href="https://prayer-times-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-prayer-times-th-dark.svg"><img src="img/live-prayer-times-th-light.svg" width="76%" alt="Prayer Times: prayer-times-th.vercel.app"></picture></a><a href="https://github.com/nazhan0-dev/prayer-times-web"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-code-th-dark.svg"><img src="img/live-code-th-light.svg" width="23.9%" alt="ดูโค้ด Prayer Times"></picture></a>
+  <a href="https://aigamelab-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-ai-game-lab-th-dark.svg"><img src="img/live-ai-game-lab-th-light.svg" width="76%" alt="AI Game Lab: aigamelab-th.vercel.app"></picture></a><a href="https://github.com/sawarindev2005/ai-game-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="img/live-code-th-dark.svg"><img src="img/live-code-th-light.svg" width="23.9%" alt="ดูโค้ด AI Game Lab"></picture></a>
+</p>
 
 <a href="mailto:Nashansama1234@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/contact-th-dark.svg"><img src="img/contact-th-light.svg" width="100%" alt="ส่งอีเมลหานัสฮาน"></picture></a>
 
