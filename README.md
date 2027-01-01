@@ -42,14 +42,18 @@ I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build
 
 ### More projects
 
-- **[IT Hub](https://github.com/nazhan0-dev/ithub-fullstack-ecommerce)**: Online store with Stripe payments. I extended a course project with coupons, notifications, favourites and banner management.
-- **[Songkhla SOS](https://github.com/sawarindev2005/Songkhla_SOS)**: Flood help requests, shelters and rescue team dispatch (team of 5)
-- **[AI Game Lab](https://github.com/sawarindev2005/ai-game-lab)**: Pixel game site for a kids' AI class, built as a pair ([live demo](https://aigamelab-th.vercel.app))
-- **[Python Algorithm Visualizers](https://github.com/nazhan0-dev/python-algorithm-visualizers)**: EV route planner using Dijkstra's algorithm, plus a sorting and searching visualizer (team project)
+<p align="center">
+  <a href="https://github.com/nazhan0-dev/ithub-fullstack-ecommerce"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-ithub-dark.svg"><img src="img/mini-ithub-light.svg" width="49%" alt="IT Hub: Online store with Stripe payments. I extended a course project with coupons, notifications, favourites and banner management."></picture></a>
+  <a href="https://github.com/sawarindev2005/Songkhla_SOS"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-songkhla-sos-dark.svg"><img src="img/mini-songkhla-sos-light.svg" width="49%" alt="Songkhla SOS: Flood help requests, shelters and rescue team dispatch (team of 5)"></picture></a>
+  <a href="https://aigamelab-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-ai-game-lab-dark.svg"><img src="img/mini-ai-game-lab-light.svg" width="49%" alt="AI Game Lab: Pixel game site for a kids' AI class, built as a pair"></picture></a>
+  <a href="https://github.com/nazhan0-dev/python-algorithm-visualizers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-algorithms-dark.svg"><img src="img/mini-algorithms-light.svg" width="49%" alt="Python Algorithm Visualizers: EV route planner using Dijkstra's algorithm, plus a sorting and searching visualizer (team project)"></picture></a>
+</p>
 
-### Contact
+<p align="right"><sub><a href="https://github.com/sawarindev2005/ai-game-lab">Source code AI Game Lab</a></sub></p>
 
-Email me at **[Nashansama1234@gmail.com](mailto:Nashansama1234@gmail.com)**. I'm happy to walk you through any of these projects.
+<a href="mailto:Nashansama1234@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/contact-dark.svg"><img src="img/contact-light.svg" width="100%" alt="Email Nashan"></picture></a>
+
+<p align="center"><a href="mailto:Nashansama1234@gmail.com">Nashansama1234@gmail.com</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">

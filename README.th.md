@@ -42,14 +42,18 @@
 
 ### โปรเจกต์อื่น ๆ
 
-- **[IT Hub](https://github.com/nazhan0-dev/ithub-fullstack-ecommerce)**: ร้านค้าออนไลน์ จ่ายเงินผ่าน Stripe ต่อยอดจากคอร์สโดยเพิ่มคูปอง แจ้งเตือน รายการโปรด และระบบจัดการแบนเนอร์
-- **[Songkhla SOS](https://github.com/sawarindev2005/Songkhla_SOS)**: แจ้งขอความช่วยเหลือน้ำท่วม ที่พักพิง และสั่งการหน่วยกู้ภัย (ทีม 5 คน)
-- **[AI Game Lab](https://github.com/sawarindev2005/ai-game-lab)**: เว็บเกมพิกเซลสำหรับคลาส AI ของเด็ก ๆ ทำกันสองคน ([เว็บจริง](https://aigamelab-th.vercel.app))
-- **[Python Algorithm Visualizers](https://github.com/nazhan0-dev/python-algorithm-visualizers)**: วางเส้นทางรถ EV ด้วย Dijkstra และโปรแกรมแสดงการเรียงลำดับกับการค้นหา (งานทีม)
+<p align="center">
+  <a href="https://github.com/nazhan0-dev/ithub-fullstack-ecommerce"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-ithub-th-dark.svg"><img src="img/mini-ithub-th-light.svg" width="49%" alt="IT Hub: ร้านค้าออนไลน์ จ่ายเงินผ่าน Stripe ต่อยอดจากคอร์สโดยเพิ่มคูปอง แจ้งเตือน รายการโปรด และระบบจัดการแบนเนอร์"></picture></a>
+  <a href="https://github.com/sawarindev2005/Songkhla_SOS"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-songkhla-sos-th-dark.svg"><img src="img/mini-songkhla-sos-th-light.svg" width="49%" alt="Songkhla SOS: แจ้งขอความช่วยเหลือน้ำท่วม ที่พักพิง และสั่งการหน่วยกู้ภัย (ทีม 5 คน)"></picture></a>
+  <a href="https://aigamelab-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-ai-game-lab-th-dark.svg"><img src="img/mini-ai-game-lab-th-light.svg" width="49%" alt="AI Game Lab: เว็บเกมพิกเซลสำหรับคลาส AI ของเด็ก ๆ ทำกันสองคน"></picture></a>
+  <a href="https://github.com/nazhan0-dev/python-algorithm-visualizers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/mini-algorithms-th-dark.svg"><img src="img/mini-algorithms-th-light.svg" width="49%" alt="Python Algorithm Visualizers: วางเส้นทางรถ EV ด้วย Dijkstra และโปรแกรมแสดงการเรียงลำดับกับการค้นหา (งานทีม)"></picture></a>
+</p>
 
-### ติดต่อ
+<p align="right"><sub><a href="https://github.com/sawarindev2005/ai-game-lab">ดูโค้ด AI Game Lab</a></sub></p>
 
-อีเมล **[Nashansama1234@gmail.com](mailto:Nashansama1234@gmail.com)** ยินดีเล่าให้ฟังทุกโปรเจกต์ครับ
+<a href="mailto:Nashansama1234@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/contact-th-dark.svg"><img src="img/contact-th-light.svg" width="100%" alt="ส่งอีเมลหานัสฮาน"></picture></a>
+
+<p align="center"><a href="mailto:Nashansama1234@gmail.com">Nashansama1234@gmail.com</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
