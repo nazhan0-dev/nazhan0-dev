@@ -2,6 +2,8 @@
 
 # สวัสดีครับ ผมนัสฮาน 👋
 
+<a href="mailto:Nashansama1234@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/intern-th-dark.svg"><img src="img/intern-th-light.svg" alt="กำลังหาที่ฝึกงาน"></picture></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/typing-th-dark.svg">
   <img src="img/typing-th-light.svg" alt="นักพัฒนาเว็บ Full-stack">
@@ -18,6 +20,13 @@
 </picture>
 
 ### โปรเจกต์เด่น
+
+<p align="center">
+  <a href="https://github.com/nazhan0-dev/Branch-Flow"><img src="img/show-branchflow-th.svg" width="32.5%" alt="BranchFlow: ดูโค้ด"></a>
+  <a href="https://prayer-times-th.vercel.app"><img src="img/show-prayer-times-th.svg" width="32.5%" alt="Prayer Times: เปิดเว็บจริง"></a>
+  <a href="https://gold-watch-phi.vercel.app"><img src="img/show-goldwatch-th.svg" width="32.5%" alt="GoldWatch: เปิดเว็บจริง"></a>
+</p>
+
 - **[BranchFlow](https://github.com/nazhan0-dev/Branch-Flow)**: ระบบเติมสินค้าและจัดส่งระหว่างสาขา ติดตามรถแบบเรียลไทม์
 - **[Prayer Times](https://github.com/nazhan0-dev/prayer-times-web)**: เวลาละหมาดครบ 77 จังหวัดและเมืองทั่วโลก ใช้ได้ 4 ภาษา ([เว็บจริง](https://prayer-times-th.vercel.app))
 - **[Beacon](https://github.com/nazhan0-dev/Workshop-Map-Beacon)**: ระบบจัดเวร รปภ. บนแผนที่ เข้ากะด้วย GPS
@@ -31,3 +40,5 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-light.svg" width="100%" alt="งูกินช่อง contribution บน GitHub">
 </picture>
+
+<sub>ภาพกะบะฮ์ใน Prayer Times: AishaAbdel, Wikimedia Commons, CC BY-SA 4.0</sub>

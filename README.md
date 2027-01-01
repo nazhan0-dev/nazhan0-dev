@@ -2,6 +2,8 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
 
 # Hi, I'm Nashan 👋
 
+<a href="mailto:Nashansama1234@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/intern-dark.svg"><img src="img/intern-light.svg" alt="Open to internships"></picture></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/typing-dark.svg">
   <img src="img/typing-light.svg" alt="Full-stack web developer">
@@ -18,6 +20,13 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
 </picture>
 
 ### Featured Projects
+
+<p align="center">
+  <a href="https://github.com/nazhan0-dev/Branch-Flow"><img src="img/show-branchflow.svg" width="32.5%" alt="BranchFlow: view the code"></a>
+  <a href="https://prayer-times-th.vercel.app"><img src="img/show-prayer-times.svg" width="32.5%" alt="Prayer Times: open the live demo"></a>
+  <a href="https://gold-watch-phi.vercel.app"><img src="img/show-goldwatch.svg" width="32.5%" alt="GoldWatch: open the live demo"></a>
+</p>
+
 - **[BranchFlow](https://github.com/nazhan0-dev/Branch-Flow)**: Branch restocking & delivery system with real-time driver tracking
 - **[Prayer Times](https://github.com/nazhan0-dev/prayer-times-web)**: Prayer times for all 77 Thai provinces and cities worldwide, in 4 languages ([live demo](https://prayer-times-th.vercel.app))
 - **[Beacon](https://github.com/nazhan0-dev/Workshop-Map-Beacon)**: Security guard shift scheduler with map-based assignment & GPS check-in
@@ -31,3 +40,5 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-light.svg" width="100%" alt="A snake eating through my GitHub contribution graph">
 </picture>
+
+<sub>Kaaba photo in Prayer Times: AishaAbdel, Wikimedia Commons, CC BY-SA 4.0</sub>
