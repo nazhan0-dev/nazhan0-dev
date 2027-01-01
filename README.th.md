@@ -38,7 +38,10 @@
 - เห็นตำแหน่งรถบนแผนที่แบบเรียลไทม์ผ่าน Socket.IO
 - เสนอวิธีแบ่งของให้แต่ละสาขาเมื่อของไม่พอ
 
-`React` `Express` `MySQL` `Socket.IO` `Leaflet`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-branchflow-dark.svg">
+  <img src="img/chips-branchflow-light.svg" alt="React, Express, MySQL, Socket.IO, Leaflet">
+</picture>
 
 <br clear="both">
 
@@ -52,7 +55,10 @@
 - กราฟตั้งแต่ 1 วันถึง 1 ปี รวมข้อมูลด้วย SQL
 - API ล่มก็ยังแสดงราคาล่าสุดที่มี
 
-`Next.js` `TypeScript` `Spring Boot` `MySQL` `Docker`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-goldwatch-dark.svg">
+  <img src="img/chips-goldwatch-light.svg" alt="Next.js, TypeScript, Spring Boot, MySQL, Docker">
+</picture>
 
 <br clear="both">
 
@@ -66,7 +72,10 @@
 - ใช้แบบออฟไลน์ได้ และติดตั้งเป็นแอปได้
 - ในไทยหาจังหวัดจากในเครื่อง ไม่ส่งพิกัดออกไป
 
-`Next.js` `TypeScript` `Tailwind` `Vitest`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-prayer-times-dark.svg">
+  <img src="img/chips-prayer-times-light.svg" alt="Next.js, TypeScript, Tailwind, Vitest">
+</picture>
 
 <br clear="both">
 
@@ -80,7 +89,10 @@
 - เข้ากะด้วย GPS ต้องอยู่ในระยะของจุดเวรเท่านั้น
 - REST API 45 เส้น มีทั้งการลาและรายงานเหตุการณ์
 
-`React` `Express` `MySQL` `Leaflet`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-beacon-dark.svg">
+  <img src="img/chips-beacon-light.svg" alt="React, Express, MySQL, Leaflet">
+</picture>
 
 <br clear="both">
 

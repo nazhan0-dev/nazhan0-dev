@@ -38,7 +38,10 @@ When a branch runs low, the system drafts a restock request, the warehouse appro
 - Live truck position on a map over Socket.IO
 - Suggests how to split stock when there is not enough
 
-`React` `Express` `MySQL` `Socket.IO` `Leaflet`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-branchflow-dark.svg">
+  <img src="img/chips-branchflow-light.svg" alt="React, Express, MySQL, Socket.IO, Leaflet">
+</picture>
 
 <br clear="both">
 
@@ -52,7 +55,10 @@ Thai and world gold prices are spread over many sites. GoldWatch puts them in on
 - Charts from 1 day to 1 year, grouped in SQL
 - Still shows the last known price if the API is down
 
-`Next.js` `TypeScript` `Spring Boot` `MySQL` `Docker`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-goldwatch-dark.svg">
+  <img src="img/chips-goldwatch-light.svg" alt="Next.js, TypeScript, Spring Boot, MySQL, Docker">
+</picture>
 
 <br clear="both">
 
@@ -66,7 +72,10 @@ Prayer times for all 77 Thai provinces and cities worldwide, in Thai, English, M
 - Works offline and installs like an app
 - Finds your province on the device, so your location stays private in Thailand
 
-`Next.js` `TypeScript` `Tailwind` `Vitest`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-prayer-times-dark.svg">
+  <img src="img/chips-prayer-times-light.svg" alt="Next.js, TypeScript, Tailwind, Vitest">
+</picture>
 
 <br clear="both">
 
@@ -80,7 +89,10 @@ Started as a one-page React workshop and grew into a full security guard schedul
 - GPS check-in that only works within range of the post
 - 45 REST endpoints, with leave requests and incident reports
 
-`React` `Express` `MySQL` `Leaflet`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/chips-beacon-dark.svg">
+  <img src="img/chips-beacon-light.svg" alt="React, Express, MySQL, Leaflet">
+</picture>
 
 <br clear="both">
 
