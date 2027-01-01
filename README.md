@@ -32,11 +32,7 @@ I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build
 
 <a href="https://gold-watch-phi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/feat-goldwatch-dark.svg"><img src="img/feat-goldwatch-light.svg" width="100%" alt="GoldWatch: Thai and world gold prices are spread over many sites. GoldWatch puts them in one place and keeps the history. Collects prices from an API and by scraping HTML; one source failing does not stop the others; Charts from 1 day to 1 year, grouped in SQL; Still shows the last known price if the API is down. Next.js, TypeScript, Spring Boot, MySQL, Docker"></picture></a>
 
-<p align="right"><sub><a href="https://github.com/nazhan0-dev/Gold-Watch">Source code GoldWatch</a></sub></p>
-
 <a href="https://prayer-times-th.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/feat-prayer-times-dark.svg"><img src="img/feat-prayer-times-light.svg" width="100%" alt="Prayer Times: Prayer times for all 77 Thai provinces and cities worldwide, in Thai, English, Malay and Arabic. Tests compare every imported time with the official Excel tables; Works offline and installs like an app; Finds your province on the device, so your location stays private in Thailand. Next.js, TypeScript, Tailwind, Vitest"></picture></a>
-
-<p align="right"><sub><a href="https://github.com/nazhan0-dev/prayer-times-web">Source code Prayer Times</a></sub></p>
 
 <a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><picture><source media="(prefers-color-scheme: dark)" srcset="img/feat-beacon-dark.svg"><img src="img/feat-beacon-light.svg" width="100%" alt="Beacon: Started as a one-page React workshop and grew into a full security guard scheduling system. Drag guards onto a map; pins show full, short or empty posts; GPS check-in that only works within range of the post; 45 REST endpoints, with leave requests and incident reports. React, Express, MySQL, Leaflet"></picture></a>
 
@@ -49,7 +45,13 @@ I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build
   <a href="https://github.com/nazhan0-dev/python-algorithm-visualizers"><picture><source media="(prefers-color-scheme: dark)" srcset="img/proj-algorithms-dark.svg"><img src="img/proj-algorithms-light.svg" width="49%" alt="Python Algorithm Visualizers: EV route planner using Dijkstra's algorithm, plus a sorting and searching visualizer (team project)"></picture></a>
 </p>
 
-<p align="right"><sub><a href="https://github.com/sawarindev2005/ai-game-lab">Source code AI Game Lab</a></sub></p>
+### Live sites
+
+| Project | Live site | Code |
+|:--|:--|:--|
+| **GoldWatch** | [gold-watch-phi.vercel.app](https://gold-watch-phi.vercel.app) | [nazhan0-dev/Gold-Watch](https://github.com/nazhan0-dev/Gold-Watch) |
+| **Prayer Times** | [prayer-times-th.vercel.app](https://prayer-times-th.vercel.app) | [nazhan0-dev/prayer-times-web](https://github.com/nazhan0-dev/prayer-times-web) |
+| **AI Game Lab** | [aigamelab-th.vercel.app](https://aigamelab-th.vercel.app) | [sawarindev2005/ai-game-lab](https://github.com/sawarindev2005/ai-game-lab) |
 
 <a href="mailto:Nashansama1234@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/contact-dark.svg"><img src="img/contact-light.svg" width="100%" alt="Email Nashan"></picture></a>
 
@@ -60,4 +62,4 @@ I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build
   <img src="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-light.svg" width="100%" alt="A snake eating through my GitHub contribution graph">
 </picture>
 
-<sub>Kaaba photo in Prayer Times: AishaAbdel, Wikimedia Commons, CC BY-SA 4.0</sub>
+<p align="center"><sub>Kaaba photo in Prayer Times: AishaAbdel, Wikimedia Commons, CC BY-SA 4.0</sub></p>
