@@ -1,6 +1,6 @@
 <p align="right"><a href="https://github.com/nazhan0-dev">English</a> · <b>ภาษาไทย</b></p>
 
-<img src="profile/banner-th.svg" width="100%" alt="นัสฮาน สามะ นักพัฒนาเว็บ Full-stack จังหวัดสงขลา">
+<img src="profile/name-th.svg" width="100%" alt="นัสฮาน สามะ นักพัฒนาเว็บ Full-stack จังหวัดสงขลา">
 <img src="profile/about-me-th.svg" width="100%" alt="เกี่ยวกับผม ผมทำเว็บแอปแบบ Full-stack ที่แก้ปัญหาในชีวิตจริง เรียนวิทยาการคอมพิวเตอร์ ชั้นปีที่ 3 มหาวิทยาลัยราชภัฏสงขลา กำลังเรียนรู้สถาปัตยกรรมฝั่ง Backend และระบบคลาวด์">
 
 <p>
