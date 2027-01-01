@@ -1,27 +1,21 @@
-<p align="right"><a href="https://github.com/nazhan0-dev">English</a> · <b>ภาษาไทย</b></p>
+[English](https://github.com/nazhan0-dev) · ภาษาไทย
 
-<img src="profile/name-th.svg" width="100%" alt="นัสฮาน สามะ นักพัฒนาเว็บ Full-stack จังหวัดสงขลา">
-<img src="profile/about-me-th.svg" width="100%" alt="เกี่ยวกับผม ผมทำเว็บแอปแบบ Full-stack ที่แก้ปัญหาในชีวิตจริง เรียนวิทยาการคอมพิวเตอร์ ชั้นปีที่ 3 มหาวิทยาลัยราชภัฏสงขลา กำลังเรียนรู้สถาปัตยกรรมฝั่ง Backend และระบบคลาวด์">
+# สวัสดีครับ ผมนัสฮาน 👋
 
-<p>
-  <a href="https://github.com/nazhan0-dev/Branch-Flow"><img src="profile/row-branchflow-th.svg" width="100%" alt="BranchFlow: เติมสินค้าให้สาขา ติดตามรถส่งของเรียลไทม์"></a>
-  <a href="https://github.com/nazhan0-dev/prayer-times-web"><img src="profile/row-prayer-times-th.svg" width="100%" alt="Prayer Times: เวลาละหมาดครบ 77 จังหวัดและเมืองทั่วโลก ใช้ได้ 4 ภาษา"></a>
-  <a href="https://github.com/nazhan0-dev/Gold-Watch"><img src="profile/row-goldwatch-th.svg" width="100%" alt="GoldWatch: ราคาทองไทยและทองโลก พร้อมกราฟย้อนหลัง"></a>
-  <a href="https://github.com/nazhan0-dev/Workshop-Map-Beacon"><img src="profile/row-beacon-th.svg" width="100%" alt="Beacon: จัดเวร รปภ. บนแผนที่ เข้ากะด้วย GPS"></a>
-  <a href="https://github.com/nazhan0-dev/ithub-fullstack-ecommerce"><img src="profile/row-ithub-th.svg" width="100%" alt="IT Hub: ร้านอุปกรณ์ไอที มีคูปอง จ่ายด้วยบัตรได้"></a>
-  <a href="https://github.com/sawarindev2005/Songkhla_SOS"><img src="profile/row-songkhla-sos-th.svg" width="100%" alt="Songkhla SOS: แจ้งขอความช่วยเหลือน้ำท่วมและทีมกู้ภัย (งานทีม)"></a>
-  <a href="https://github.com/sawarindev2005/ai-game-lab"><img src="profile/row-ai-game-lab-th.svg" width="100%" alt="AI Game Lab: เว็บเกมพิกเซลสำหรับคลาส AI ของเด็ก ๆ ทำกันสองคน"></a>
-</p>
+นักศึกษาวิทยาการคอมพิวเตอร์ ชั้นปีที่ 3 มหาวิทยาลัยราชภัฏสงขลา ชอบทำเว็บแอปแบบ Full-stack ที่แก้ปัญหาในชีวิตจริง
 
-<p align="right"><a href="https://github.com/nazhan0-dev?tab=repositories">ดู repo ทั้งหมด</a></p>
+- เทคโนโลยี: React · Next.js · Node.js · Express · MySQL · Socket.IO · Python · Java · Spring Boot · TypeScript
+- เครื่องมือ: Git · GitHub Actions · Docker · Postman · Figma · Jira
+- เครื่องมือ AI: ChatGPT · Codex · Claude · Claude Code · Gemini · Grok
+- กำลังเรียนรู้: สถาปัตยกรรมฝั่ง Backend และระบบคลาวด์
+- Nashansama1234@gmail.com
 
-<img src="profile/tools-th.svg" width="100%" alt="เทคโนโลยีที่ใช้: React, Next.js, TypeScript, Tailwind, Node.js, Express, Socket.IO, Java, Spring Boot, Python, MySQL, Docker, Git, GitHub Actions, Figma, Jira, Postman, ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-light.svg" width="100%" alt="งูกินช่อง contribution บน GitHub">
-</picture>
-
-<p align="center"><b><a href="https://gold-watch-phi.vercel.app">ดูเว็บ GoldWatch</a></b> · <a href="mailto:Nashansama1234@gmail.com">Nashansama1234@gmail.com</a></p>
-
-<p align="center"><sub>ภาพกะบะฮ์ใน Prayer Times: AishaAbdel, Wikimedia Commons, CC BY-SA 4.0</sub></p>
+### โปรเจกต์เด่น
+- **[BranchFlow](https://github.com/nazhan0-dev/Branch-Flow)**: ระบบเติมสินค้าและจัดส่งระหว่างสาขา ติดตามรถแบบเรียลไทม์
+- **[Prayer Times](https://github.com/nazhan0-dev/prayer-times-web)**: เวลาละหมาดครบ 77 จังหวัดและเมืองทั่วโลก ใช้ได้ 4 ภาษา ([เว็บจริง](https://prayer-times-th.vercel.app))
+- **[Beacon](https://github.com/nazhan0-dev/Workshop-Map-Beacon)**: ระบบจัดเวร รปภ. บนแผนที่ เข้ากะด้วย GPS
+- **[IT Hub](https://github.com/nazhan0-dev/ithub-fullstack-ecommerce)**: ร้านค้าออนไลน์อุปกรณ์ไอที จ่ายเงินผ่าน Stripe
+- **[GoldWatch](https://github.com/nazhan0-dev/Gold-Watch)**: เว็บติดตามราคาทองไทย ([เว็บจริง](https://gold-watch-phi.vercel.app))
+- **[Python Algorithm Visualizers](https://github.com/nazhan0-dev/python-algorithm-visualizers)**: วางเส้นทางรถ EV ด้วย Dijkstra และโปรแกรมแสดงการเรียงลำดับกับการค้นหา (งานทีม)
+- **[Songkhla SOS](https://github.com/sawarindev2005/Songkhla_SOS)**: ระบบแจ้งขอความช่วยเหลือน้ำท่วมและจัดทีมกู้ภัย (งานทีม)
+- **[AI Game Lab](https://github.com/sawarindev2005/ai-game-lab)**: เว็บเกมพิกเซลสำหรับคลาส AI ของเด็ก ๆ ทำกันสองคน ([เว็บจริง](https://aigamelab-th.vercel.app))
