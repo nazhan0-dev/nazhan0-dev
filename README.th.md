@@ -26,3 +26,8 @@
 - **[Python Algorithm Visualizers](https://github.com/nazhan0-dev/python-algorithm-visualizers)**: วางเส้นทางรถ EV ด้วย Dijkstra และโปรแกรมแสดงการเรียงลำดับกับการค้นหา (งานทีม)
 - **[Songkhla SOS](https://github.com/sawarindev2005/Songkhla_SOS)**: ระบบแจ้งขอความช่วยเหลือน้ำท่วมและจัดทีมกู้ภัย (งานทีม)
 - **[AI Game Lab](https://github.com/sawarindev2005/ai-game-lab)**: เว็บเกมพิกเซลสำหรับคลาส AI ของเด็ก ๆ ทำกันสองคน ([เว็บจริง](https://aigamelab-th.vercel.app))
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-light.svg" width="100%" alt="งูกินช่อง contribution บน GitHub">
+</picture>

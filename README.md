@@ -26,3 +26,8 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
 - **[Python Algorithm Visualizers](https://github.com/nazhan0-dev/python-algorithm-visualizers)**: EV route planner using Dijkstra's algorithm, plus a sorting & searching visualizer (team project)
 - **[Songkhla SOS](https://github.com/sawarindev2005/Songkhla_SOS)**: Flood help requests and rescue team coordination (team project)
 - **[AI Game Lab](https://github.com/sawarindev2005/ai-game-lab)**: Pixel game site for a kids' AI class, built as a pair ([live demo](https://aigamelab-th.vercel.app))
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/nazhan0-dev/nazhan0-dev/output/snake-light.svg" width="100%" alt="A snake eating through my GitHub contribution graph">
+</picture>
