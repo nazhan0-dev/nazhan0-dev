@@ -2,13 +2,20 @@
 
 # สวัสดีครับ ผมนัสฮาน 👋
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/typing-th-dark.svg">
+  <img src="img/typing-th-light.svg" alt="นักพัฒนาเว็บ Full-stack">
+</picture>
+
 นักศึกษาวิทยาการคอมพิวเตอร์ ชั้นปีที่ 3 มหาวิทยาลัยราชภัฏสงขลา ชอบทำเว็บแอปแบบ Full-stack ที่แก้ปัญหาในชีวิตจริง
 
-- เทคโนโลยี: React · Next.js · Node.js · Express · MySQL · Socket.IO · Python · Java · Spring Boot · TypeScript
-- เครื่องมือ: Git · GitHub Actions · Docker · Postman · Figma · Jira
-- เครื่องมือ AI: ChatGPT · Codex · Claude · Claude Code · Gemini · Grok
 - กำลังเรียนรู้: สถาปัตยกรรมฝั่ง Backend และระบบคลาวด์
 - Nashansama1234@gmail.com
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/stack-th-dark.svg">
+  <img src="img/stack-th-light.svg" alt="เทคโนโลยี: React, Next.js, Node.js, Express, MySQL, Socket.IO, Python, Java, Spring Boot, TypeScript, Tailwind. เครื่องมือ: Git, GitHub Actions, Docker, Postman, Figma, Jira. เครื่องมือ AI: ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
+</picture>
 
 ### โปรเจกต์เด่น
 - **[BranchFlow](https://github.com/nazhan0-dev/Branch-Flow)**: ระบบเติมสินค้าและจัดส่งระหว่างสาขา ติดตามรถแบบเรียลไทม์

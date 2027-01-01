@@ -2,13 +2,20 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
 
 # Hi, I'm Nashan 👋
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/typing-dark.svg">
+  <img src="img/typing-light.svg" alt="Full-stack web developer">
+</picture>
+
 3rd-year Computer Science student at Songkhla Rajabhat University, passionate about building full-stack web applications that solve real-world problems.
 
-- Stack: React · Next.js · Node.js · Express · MySQL · Socket.IO · Python · Java · Spring Boot · TypeScript
-- Tools: Git · GitHub Actions · Docker · Postman · Figma · Jira
-- AI tools: ChatGPT · Codex · Claude · Claude Code · Gemini · Grok
 - Currently learning: backend architecture & cloud
 - Nashansama1234@gmail.com
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/stack-dark.svg">
+  <img src="img/stack-light.svg" alt="Stack: React, Next.js, Node.js, Express, MySQL, Socket.IO, Python, Java, Spring Boot, TypeScript, Tailwind. Tools: Git, GitHub Actions, Docker, Postman, Figma, Jira. AI tools: ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
+</picture>
 
 ### Featured Projects
 - **[BranchFlow](https://github.com/nazhan0-dev/Branch-Flow)**: Branch restocking & delivery system with real-time driver tracking
