@@ -15,8 +15,8 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
 - Nashansama1234@gmail.com
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/stack-dark.svg">
-  <img src="img/stack-light.svg" alt="Stack: React, Next.js, Node.js, Express, MySQL, Socket.IO, Python, Java, Spring Boot, TypeScript, Tailwind. Tools: Git, GitHub Actions, Docker, Postman, Figma, Jira. AI tools: ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
+  <source media="(prefers-color-scheme: dark)" srcset="img/skills-dark.svg">
+  <img src="img/skills-light.svg" alt="Frontend: React, Next.js, TypeScript, Tailwind. Backend: Node.js, Express, Socket.IO, Java, Spring Boot, Python. Data and DevOps: MySQL, Docker, Git, GitHub Actions. Design and testing: Figma, Jira, Postman. AI tools: ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
 </picture>
 
 ### Featured Projects

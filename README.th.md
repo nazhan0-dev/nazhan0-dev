@@ -15,8 +15,8 @@
 - Nashansama1234@gmail.com
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/stack-th-dark.svg">
-  <img src="img/stack-th-light.svg" alt="เทคโนโลยี: React, Next.js, Node.js, Express, MySQL, Socket.IO, Python, Java, Spring Boot, TypeScript, Tailwind. เครื่องมือ: Git, GitHub Actions, Docker, Postman, Figma, Jira. เครื่องมือ AI: ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
+  <source media="(prefers-color-scheme: dark)" srcset="img/skills-th-dark.svg">
+  <img src="img/skills-th-light.svg" alt="หน้าเว็บ: React, Next.js, TypeScript, Tailwind. หลังบ้าน: Node.js, Express, Socket.IO, Java, Spring Boot, Python. ข้อมูลและ DevOps: MySQL, Docker, Git, GitHub Actions. ออกแบบและทดสอบ: Figma, Jira, Postman. เครื่องมือ AI: ChatGPT, Codex, Claude, Claude Code, Gemini, Grok">
 </picture>
 
 ### โปรเจกต์เด่น
