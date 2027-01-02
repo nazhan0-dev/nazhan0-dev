@@ -5,8 +5,8 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
 <a href="mailto:Nashansama1234@gmail.com"><picture>  <source media="(prefers-color-scheme: dark)" srcset="img/intern-dark.svg">  <img src="img/intern-light.svg" alt="Open to internships"></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/typing-dark.svg">
-  <img src="img/typing-light.svg" alt="Full-stack web developer">
+  <source media="(prefers-color-scheme: dark)" srcset="img/typing-role-dark.svg">
+  <img src="img/typing-role-light.svg" alt="Full-stack developer and software engineer">
 </picture>
 
 I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build web apps around problems I see in daily life, from the database and API to the page people use. Right now I'm learning backend architecture and cloud, and I'm looking for an internship where I can work on real products with a team.

@@ -5,8 +5,8 @@
 <a href="mailto:Nashansama1234@gmail.com"><picture>  <source media="(prefers-color-scheme: dark)" srcset="img/intern-th-dark.svg">  <img src="img/intern-th-light.svg" alt="กำลังหาที่ฝึกงาน"></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/typing-th-dark.svg">
-  <img src="img/typing-th-light.svg" alt="นักพัฒนาเว็บ Full-stack">
+  <source media="(prefers-color-scheme: dark)" srcset="img/typing-role-th-dark.svg">
+  <img src="img/typing-role-th-light.svg" alt="Full-stack developer และ Software engineer">
 </picture>
 
 ผมเรียนวิทยาการคอมพิวเตอร์ ชั้นปีที่ 3 มหาวิทยาลัยราชภัฏสงขลา ชอบทำเว็บแอปจากปัญหาที่เจอในชีวิตจริง ตั้งแต่ฐานข้อมูลและ API จนถึงหน้าเว็บที่คนใช้ ตอนนี้กำลังเรียนรู้สถาปัตยกรรมฝั่ง Backend กับระบบคลาวด์ และกำลังหาที่ฝึกงานที่ได้ทำงานจริงร่วมกับทีม
