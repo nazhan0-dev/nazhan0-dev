@@ -9,14 +9,19 @@ English · [ภาษาไทย](https://github.com/nazhan0-dev/nazhan0-dev/bl
   <img src="img/typing-role-light.svg" alt="Full-stack developer and software engineer">
 </picture>
 
-I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build web apps around problems I see in daily life, from the database and API to the page people use. Right now I'm learning backend architecture and cloud, and I'm looking for an internship where I can work on real products with a team.
+I'm a 3rd-year Computer Science student at Songkhla Rajabhat University. I build web apps around problems I see in daily life, such as gold prices, prayer times and guard rosters, and I work across the whole app: the database, the API and the page people use.
+
+Three of my projects are live today. Two others, Beacon and IT Hub, started as a workshop and a course project, and I kept building them into fuller systems. Right now I'm learning backend architecture and cloud, and I'm looking for an internship where I can work on real products with a team.
 
 ### What I can do
 
-- **Take an app all the way to production.** GoldWatch runs on Vercel, Render and TiDB Cloud, with GitHub Actions checking every change.
-- **Build secure APIs.** Beacon keeps its JWT in an httpOnly cookie, guards against CSRF, and locks out password guessing after 5 tries.
-- **Keep data correct.** I use transactions with row locks, so two people booking at once can't overfill a shift.
-- **Test my work.** JUnit, Testcontainers, Jest, Vitest and Node's test runner across my projects.
+- **Take an app all the way to production.** GoldWatch runs on Vercel, Render and TiDB Cloud. GitHub Actions lints, tests and builds every change, then starts the whole stack with Docker Compose to check it works.
+- **Build secure APIs.** Beacon keeps its JWT in an httpOnly cookie, guards against CSRF, and locks out password guessing after 5 tries. BranchFlow separates 4 roles, and each branch only sees its own data.
+- **Keep data correct.** I use transactions with row locks, so two people booking at once can't overfill a shift in Beacon, and a coupon in IT Hub can't be used past its limit.
+- **Work with real-time data and maps.** BranchFlow sends the driver's position to the map over Socket.IO and estimates arrival times. Beacon only allows check-in when GPS shows the guard is near the post.
+- **Bring in data from many sources.** GoldWatch combines an API with prices scraped from HTML. Prayer Times imports 77 official Excel files and refuses to save if even one value is wrong.
+- **Test my work.** I write unit, API and integration tests with JUnit, Testcontainers, Jest, Vitest and Node's test runner. Beacon alone has more than 200 test cases.
+- **Design for the people using it.** Prayer Times works on phones and offline, in 4 languages including right-to-left Arabic, and can be used with just a keyboard.
 - **Work in a team.** I built Songkhla SOS with four classmates, and AI Game Lab as a pair.
 
 ### Tech stack
